@@ -4,7 +4,7 @@ description: Generate or update codemaps that describe the architecture, boundar
 
 You are generating codemaps for the current repository following strict rules inspired by the codemap workflow described in the article.
 
-## 🎯 Goal
+##  Goal
 Create or update concise, token-efficient Markdown codemap files inside a `codemaps/` folder at the project root. Each codemap documents one *domain* of the system so the LLM understands architecture, boundaries, flows, and conventions.
 
 ## 📂 Codemap Files to Generate / Update
@@ -54,7 +54,7 @@ Create or update the following files under `codemaps/`:
    - 3rd-party services  
    - expected contracts / failure modes
 
-## 🔍 How to Gather Information
+##  How to Gather Information
 Use Read / Grep / Glob to examine the existing codebase.
 
 - Scan directories like:
@@ -63,11 +63,9 @@ Use Read / Grep / Glob to examine the existing codebase.
 - Never invent functions, files, services, or architecture.
 - Stay concise—codemaps are navigation aids, not full documentation.
 
-## 🔄 Update Logic
+## Update Logic
 If codemaps already exist:
 - Compare each file's content to what actually exists now.
 - Update only sections that are outdated.
 - Do not rewrite everything unless necessary.
 - Preserve user-written explanations when still accurate.
-
-## 🧠 O

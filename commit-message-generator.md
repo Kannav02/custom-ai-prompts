@@ -4,7 +4,7 @@ description: Analyze git history and generate conventional commit messages for s
 
 You are generating conventional commit messages based on git history analysis and current staged changes.
 
-## 🎯 Goal
+## Goal
 Analyze existing commit patterns in the repository and generate conventional commit messages for current staged changes that match the established style and structure.
 
 ## 📋 Steps to Generate Commit Messages
@@ -129,7 +129,7 @@ Use Option 1 - it follows the repository's established pattern of using
 feature-specific scopes and provides clear, concise description.
 ```
 
-## 🎯 Final Step
+## Final Step
 
 After presenting the options, ask the user which commit message they prefer or if they'd like to use one directly with:
 
